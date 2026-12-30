@@ -1,0 +1,13 @@
+# Copy outside the installed destination, then preview with --overrides.
+schema_version = 1
+# reasoning_effort = "medium"
+# max_agents = 4
+# worker_effort = "high"
+# review_effort = "medium"
+# model = "your-confirmed-model-id"
+# worker_model = "your-confirmed-model-id"
+# review_model = "your-confirmed-model-id"
+# pr_policy = "auto-draft"
+# pr_size_limit = 500
+# pr_size_strict = false
+# automation_enabled = false

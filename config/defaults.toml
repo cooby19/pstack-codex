@@ -1,0 +1,8 @@
+schema_version = 1
+reasoning_effort = "medium"
+max_agents = 4
+retry_limit = 2
+pr_policy = "manual"
+pr_size_limit = 500
+pr_size_strict = false
+automation_enabled = false

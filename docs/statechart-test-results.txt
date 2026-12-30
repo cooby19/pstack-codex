@@ -1,0 +1,12 @@
+✔ TLA+ values reach the view as the skill says: sequences from 1, sets as arrays (2.778088ms)
+✔ a value outside the grammar TLC prints is an error, never a guess (0.797551ms)
+✔ a label prints each value in TLA+, so values that TLC tells apart look apart (0.733726ms)
+✔ equal TLA+ values share one key and unequal ones do not, as TLC compares them (1.532909ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 203.773236

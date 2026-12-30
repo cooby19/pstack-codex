@@ -1,0 +1,1 @@
+{"goal":"Deliver a verified change","max_agents":2,"minutes":60,"phases":[{"id":"design","goal":"Identify minimal change","owner":"root","evidence":"Scoped approach and acceptance criteria","depends":[]},{"id":"build","goal":"Implement and test","owner":"worker","evidence":"Diff and behavior tests","depends":["design"]}]}

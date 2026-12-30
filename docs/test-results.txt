@@ -1,0 +1,20 @@
+test_benny_manual_intake (test_pstack.Pstack.test_benny_manual_intake) ... ok
+test_conflict_no_write (test_pstack.Pstack.test_conflict_no_write) ... ok
+test_dag_and_leases (test_pstack.Pstack.test_dag_and_leases) ... ok
+test_drift (test_pstack.Pstack.test_drift) ... ok
+test_event_dedup_and_lock (test_pstack.Pstack.test_event_dedup_and_lock) ... ok
+test_existing_config_preserved (test_pstack.Pstack.test_existing_config_preserved) ... ok
+test_hook_denies_external (test_pstack.Pstack.test_hook_denies_external) ... ok
+test_index (test_pstack.Pstack.test_index) ... ok
+test_invalid_override (test_pstack.Pstack.test_invalid_override) ... ok
+test_no_contract_stop (test_pstack.Pstack.test_no_contract_stop) ... ok
+test_no_self_contract (test_pstack.Pstack.test_no_self_contract) ... ok
+test_plan (test_pstack.Pstack.test_plan) ... ok
+test_preview_idempotence (test_pstack.Pstack.test_preview_idempotence) ... ok
+test_read_only_worktree (test_pstack.Pstack.test_read_only_worktree) ... ok
+test_verify_fingerprint_and_retry (test_pstack.Pstack.test_verify_fingerprint_and_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.821s
+
+OK
